@@ -44,7 +44,7 @@ const Login = () => {
                         <Lock className="text-white" size={32} />
                     </div>
                     <h1 className="text-3xl font-bold text-slate-900 tracking-tight">PrimeConnect</h1>
-                    <p className="text-slate-500 mt-2 font-medium">Elevating your SMS communications</p>
+                    <p className="text-slate-500 mt-2 font-medium">Sign in to send and track your SMS</p>
                 </div>
 
                 <form onSubmit={handleSubmit} className="space-y-6">
